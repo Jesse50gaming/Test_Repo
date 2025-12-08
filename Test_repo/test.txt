@@ -1,3 +1,4 @@
 this is a test file
 I added this line
 I added this line third
+I added this line fourth
